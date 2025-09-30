@@ -113,9 +113,9 @@ Custom-Ransomware-Simulation/
 
 ### ✍️ Developer
 
-> [MD SAMIUR RAHMAN TANIM](https://github.com/CodeWithTanim)
-> Intern at [Codec Technologies](http://codectechnologies.in/)
-> 🔗 [GitHub](https://github.com/CodeWithTanim) | [LinkedIn](https://www.linkedin.com/in/CodeWithTanim)
+> [PARAMESH N T](https://github.com/ANIL-1254-BASH\)
+> Intern at [Codec Technologies]
+> 🔗 [GitHub](https://github.com/ANIL-1254-BASH) | [LinkedIn](https://www.linkedin.com/in/paramesh-n-t-608606281/)
 
 ---
 
